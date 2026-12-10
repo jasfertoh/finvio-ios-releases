@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.1.156",
+          "buildVersion": "156",
+          "date": "2026-12-10T13:04:27Z",
+          "localizedDescription": "- Leave surplus of an over-allocated offset as income",
+          "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.156/Finvio.ipa",
+          "size": 7939877,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.154",
           "buildVersion": "154",
           "date": "2026-11-16T14:24:47Z",
@@ -476,11 +485,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.1.154",
-      "versionDate": "2026-11-16T14:24:47Z",
-      "versionDescription": "- Match the web app's look; updates are a quiet bar with a tap-back notification",
-      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.154/Finvio.ipa",
-      "size": 7934394
+      "version": "0.1.156",
+      "versionDate": "2026-12-10T13:04:27Z",
+      "versionDescription": "- Leave surplus of an over-allocated offset as income",
+      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.156/Finvio.ipa",
+      "size": 7939877
     }
   ],
   "news": []

@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.1.165",
+          "buildVersion": "165",
+          "date": "2026-12-11T14:29:16Z",
+          "localizedDescription": "- Fix More icon glitch, optimize transitions/scrolling, align core tabs, and use icon theme picker",
+          "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.165/Finvio.ipa",
+          "size": 8554440,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.164",
           "buildVersion": "164",
           "date": "2026-12-11T14:04:42Z",
@@ -530,11 +539,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.1.164",
-      "versionDate": "2026-12-11T14:04:42Z",
-      "versionDescription": "- Redesign iOS design system, navigation shell, and Overview to match web UI",
-      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.164/Finvio.ipa",
-      "size": 8510636
+      "version": "0.1.165",
+      "versionDate": "2026-12-11T14:29:16Z",
+      "versionDescription": "- Fix More icon glitch, optimize transitions/scrolling, align core tabs, and use icon theme picker",
+      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.165/Finvio.ipa",
+      "size": 8554440
     }
   ],
   "news": []

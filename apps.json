@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.1.163",
+          "buildVersion": "163",
+          "date": "2026-12-11T13:44:35Z",
+          "localizedDescription": "- Simplify prepayment sheet and add searchbar to link existing income",
+          "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.163/Finvio.ipa",
+          "size": 8355712,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.162",
           "buildVersion": "162",
           "date": "2026-12-11T13:32:16Z",
@@ -512,11 +521,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.1.162",
-      "versionDate": "2026-12-11T13:32:16Z",
-      "versionDescription": "- Upgrade shared-subscription prepay: link existing payments, runway ledger, presets, low-credit alerts, and price-change impact",
-      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.162/Finvio.ipa",
-      "size": 8342379
+      "version": "0.1.163",
+      "versionDate": "2026-12-11T13:44:35Z",
+      "versionDescription": "- Simplify prepayment sheet and add searchbar to link existing income",
+      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.163/Finvio.ipa",
+      "size": 8355712
     }
   ],
   "news": []

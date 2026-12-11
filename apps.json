@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.1.160",
+          "buildVersion": "160",
+          "date": "2026-12-11T07:22:46Z",
+          "localizedDescription": "- Fix delta sync, outbox/Undo races, offline auth, split rollbacks, SafeToSpend parity, and UI bugs\n- Fix Swift 6 isolation and type-check time in refund suggestions; decode test queries\n- Suggest which purchase a refund is for, plainer toasts, and delta sync",
+          "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.160/Finvio.ipa",
+          "size": 8054852,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.156",
           "buildVersion": "156",
           "date": "2026-12-10T13:04:27Z",
@@ -485,11 +494,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.1.156",
-      "versionDate": "2026-12-10T13:04:27Z",
-      "versionDescription": "- Leave surplus of an over-allocated offset as income",
-      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.156/Finvio.ipa",
-      "size": 7939877
+      "version": "0.1.160",
+      "versionDate": "2026-12-11T07:22:46Z",
+      "versionDescription": "- Fix delta sync, outbox/Undo races, offline auth, split rollbacks, SafeToSpend parity, and UI bugs\n- Fix Swift 6 isolation and type-check time in refund suggestions; decode test queries\n- Suggest which purchase a refund is for, plainer toasts, and delta sync",
+      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.160/Finvio.ipa",
+      "size": 8054852
     }
   ],
   "news": []

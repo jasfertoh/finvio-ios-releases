@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.1.162",
+          "buildVersion": "162",
+          "date": "2026-12-11T13:32:16Z",
+          "localizedDescription": "- Upgrade shared-subscription prepay: link existing payments, runway ledger, presets, low-credit alerts, and price-change impact",
+          "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.162/Finvio.ipa",
+          "size": 8342379,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.161",
           "buildVersion": "161",
           "date": "2026-12-11T08:04:46Z",
@@ -503,11 +512,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.1.161",
-      "versionDate": "2026-12-11T08:04:46Z",
-      "versionDescription": "- Add multi-intent Smart Add, transaction compile/merge, FX split entry, and web-aligned UI polish",
-      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.161/Finvio.ipa",
-      "size": 8244189
+      "version": "0.1.162",
+      "versionDate": "2026-12-11T13:32:16Z",
+      "versionDescription": "- Upgrade shared-subscription prepay: link existing payments, runway ledger, presets, low-credit alerts, and price-change impact",
+      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.162/Finvio.ipa",
+      "size": 8342379
     }
   ],
   "news": []

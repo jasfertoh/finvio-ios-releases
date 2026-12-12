@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.1.167",
+          "buildVersion": "167",
+          "date": "2026-12-12T18:04:46Z",
+          "localizedDescription": "- Fix credit card statement due dates, paid-cycle detection, and bug-hunt crash/perf issues",
+          "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.167/Finvio.ipa",
+          "size": 8844182,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.166",
           "buildVersion": "166",
           "date": "2026-12-12T17:37:51Z",
@@ -548,11 +557,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.1.166",
-      "versionDate": "2026-12-12T17:37:51Z",
-      "versionDescription": "- Switch to Plus Jakarta Sans, auto-detect prepay transfers, swipe actions, sparklines, and unified dark hero cards",
-      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.166/Finvio.ipa",
-      "size": 8804899
+      "version": "0.1.167",
+      "versionDate": "2026-12-12T18:04:46Z",
+      "versionDescription": "- Fix credit card statement due dates, paid-cycle detection, and bug-hunt crash/perf issues",
+      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.167/Finvio.ipa",
+      "size": 8844182
     }
   ],
   "news": []

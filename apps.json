@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.1.166",
+          "buildVersion": "166",
+          "date": "2026-12-12T17:37:51Z",
+          "localizedDescription": "- Switch to Plus Jakarta Sans, auto-detect prepay transfers, swipe actions, sparklines, and unified dark hero cards",
+          "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.166/Finvio.ipa",
+          "size": 8804899,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.165",
           "buildVersion": "165",
           "date": "2026-12-11T14:29:16Z",
@@ -539,11 +548,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.1.165",
-      "versionDate": "2026-12-11T14:29:16Z",
-      "versionDescription": "- Fix More icon glitch, optimize transitions/scrolling, align core tabs, and use icon theme picker",
-      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.165/Finvio.ipa",
-      "size": 8554440
+      "version": "0.1.166",
+      "versionDate": "2026-12-12T17:37:51Z",
+      "versionDescription": "- Switch to Plus Jakarta Sans, auto-detect prepay transfers, swipe actions, sparklines, and unified dark hero cards",
+      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.166/Finvio.ipa",
+      "size": 8804899
     }
   ],
   "news": []

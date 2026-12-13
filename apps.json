@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.1.168",
+          "buildVersion": "168",
+          "date": "2026-12-13T19:10:19Z",
+          "localizedDescription": "- Phase 1: wire loans into Net Worth/Forecast/Safe-to-Spend and improve Cash Forecast",
+          "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.168/Finvio.ipa",
+          "size": 8914915,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.167",
           "buildVersion": "167",
           "date": "2026-12-12T18:04:46Z",
@@ -557,11 +566,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.1.167",
-      "versionDate": "2026-12-12T18:04:46Z",
-      "versionDescription": "- Fix credit card statement due dates, paid-cycle detection, and bug-hunt crash/perf issues",
-      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.167/Finvio.ipa",
-      "size": 8844182
+      "version": "0.1.168",
+      "versionDate": "2026-12-13T19:10:19Z",
+      "versionDescription": "- Phase 1: wire loans into Net Worth/Forecast/Safe-to-Spend and improve Cash Forecast",
+      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.168/Finvio.ipa",
+      "size": 8914915
     }
   ],
   "news": []

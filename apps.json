@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.1.169",
+          "buildVersion": "169",
+          "date": "2026-12-13T19:19:29Z",
+          "localizedDescription": "- Phase 2: Budgets 2.0 (history, drill-down, overall cap, flexible cycles, alerts)",
+          "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.169/Finvio.ipa",
+          "size": 9021785,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.168",
           "buildVersion": "168",
           "date": "2026-12-13T19:10:19Z",
@@ -566,11 +575,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.1.168",
-      "versionDate": "2026-12-13T19:10:19Z",
-      "versionDescription": "- Phase 1: wire loans into Net Worth/Forecast/Safe-to-Spend and improve Cash Forecast",
-      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.168/Finvio.ipa",
-      "size": 8914915
+      "version": "0.1.169",
+      "versionDate": "2026-12-13T19:19:29Z",
+      "versionDescription": "- Phase 2: Budgets 2.0 (history, drill-down, overall cap, flexible cycles, alerts)",
+      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.169/Finvio.ipa",
+      "size": 9021785
     }
   ],
   "news": []

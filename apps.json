@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.1.171",
+          "buildVersion": "171",
+          "date": "2026-12-17T14:53:14Z",
+          "localizedDescription": "- Fix Singapore tax calculation and add Phase 4 Savings Goals 2.0",
+          "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.171/Finvio.ipa",
+          "size": 9244320,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.170",
           "buildVersion": "170",
           "date": "2026-12-17T11:27:23Z",
@@ -584,11 +593,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.1.170",
-      "versionDate": "2026-12-17T11:27:23Z",
-      "versionDescription": "- Phase 3: custom categories, multi-category splits, and unified linked-transaction display parity",
-      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.170/Finvio.ipa",
-      "size": 9130195
+      "version": "0.1.171",
+      "versionDate": "2026-12-17T14:53:14Z",
+      "versionDescription": "- Fix Singapore tax calculation and add Phase 4 Savings Goals 2.0",
+      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.171/Finvio.ipa",
+      "size": 9244320
     }
   ],
   "news": []

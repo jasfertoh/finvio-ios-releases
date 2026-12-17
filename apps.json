@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.1.172",
+          "buildVersion": "172",
+          "date": "2026-12-17T16:15:37Z",
+          "localizedDescription": "- Phase 5: multi-currency accounts, Insights 2.0, saved filters, and signed App Groups wiring",
+          "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.172/Finvio.ipa",
+          "size": 9346945,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.171",
           "buildVersion": "171",
           "date": "2026-12-17T14:53:14Z",
@@ -593,11 +602,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.1.171",
-      "versionDate": "2026-12-17T14:53:14Z",
-      "versionDescription": "- Fix Singapore tax calculation and add Phase 4 Savings Goals 2.0",
-      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.171/Finvio.ipa",
-      "size": 9244320
+      "version": "0.1.172",
+      "versionDate": "2026-12-17T16:15:37Z",
+      "versionDescription": "- Phase 5: multi-currency accounts, Insights 2.0, saved filters, and signed App Groups wiring",
+      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.172/Finvio.ipa",
+      "size": 9346945
     }
   ],
   "news": []

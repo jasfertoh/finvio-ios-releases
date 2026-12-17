@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.1.170",
+          "buildVersion": "170",
+          "date": "2026-12-17T11:27:23Z",
+          "localizedDescription": "- Phase 3: custom categories, multi-category splits, and unified linked-transaction display parity",
+          "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.170/Finvio.ipa",
+          "size": 9130195,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.169",
           "buildVersion": "169",
           "date": "2026-12-13T19:19:29Z",
@@ -575,11 +584,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.1.169",
-      "versionDate": "2026-12-13T19:19:29Z",
-      "versionDescription": "- Phase 2: Budgets 2.0 (history, drill-down, overall cap, flexible cycles, alerts)",
-      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.169/Finvio.ipa",
-      "size": 9021785
+      "version": "0.1.170",
+      "versionDate": "2026-12-17T11:27:23Z",
+      "versionDescription": "- Phase 3: custom categories, multi-category splits, and unified linked-transaction display parity",
+      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.170/Finvio.ipa",
+      "size": 9130195
     }
   ],
   "news": []

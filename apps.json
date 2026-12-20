@@ -26,6 +26,15 @@
       },
       "versions": [
         {
+          "version": "0.1.173",
+          "buildVersion": "173",
+          "date": "2026-12-20T04:58:06Z",
+          "localizedDescription": "- Sync categorization parity: habit hysteresis, outlet prefix matching, amount rules, SG merchant directory",
+          "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.173/Finvio.ipa",
+          "size": 9347875,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.172",
           "buildVersion": "172",
           "date": "2026-12-17T16:15:37Z",
@@ -602,11 +611,11 @@
           "minOSVersion": "18.0"
         }
       ],
-      "version": "0.1.172",
-      "versionDate": "2026-12-17T16:15:37Z",
-      "versionDescription": "- Phase 5: multi-currency accounts, Insights 2.0, saved filters, and signed App Groups wiring",
-      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.172/Finvio.ipa",
-      "size": 9346945
+      "version": "0.1.173",
+      "versionDate": "2026-12-20T04:58:06Z",
+      "versionDescription": "- Sync categorization parity: habit hysteresis, outlet prefix matching, amount rules, SG merchant directory",
+      "downloadURL": "https://github.com/jasfertoh/finvio-ios-releases/releases/download/v0.1.173/Finvio.ipa",
+      "size": 9347875
     }
   ],
   "news": []
